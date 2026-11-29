@@ -1,13 +1,5 @@
-<div align="center">
-
-# 👋 Hi, I'm Bagas!
-
-### Bagas Tresno Nanda Mustida Sakli
-
-</div>
-
 ```rust
-struct Developer {
+struct Introduce {
     name: &'static str,
     interests: [&'static str; 3],
     mindset: &'static str,
