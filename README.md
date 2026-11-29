@@ -4,9 +4,27 @@
 
 ### Bagas Tresno Nanda Mustida Sakli
 
-I'm a developer who enjoys learning and building useful applications. I'm interested in web development, backend engineering, databases, and using technology to solve real-world problems.
-
 </div>
+
+```rust
+struct Developer {
+    name: &'static str,
+    interests: [&'static str; 3],
+    mindset: &'static str,
+}
+
+fn main() {
+    let bagas = Developer {
+        name: "Bagas Tresno Nanda Mustida Sakli",
+        interests: ["web development", "backend engineering", "databases"],
+        mindset: "Keep learning, keep building.",
+    };
+
+    println!("Hi, I'm {}!", bagas.name);
+    println!("I'm interested in: {}.", bagas.interests.join(", "));
+    println!("{}", bagas.mindset);
+}
+```
 
 ---
 
