@@ -8,7 +8,7 @@ struct Introduce {
 fn main() {
     let bagas = Introduce {
         name: "Bagas Tresno Nanda Mustida Sakli",
-        interests: ["web development", "backend engineering", "databases"],
+        interests: ["web development", "backend enthusiast", "databases"],
         mindset: "I can learn anything I want.",
     };
 
