@@ -9,7 +9,7 @@ fn main() {
     let bagas = Developer {
         name: "Bagas Tresno Nanda Mustida Sakli",
         interests: ["web development", "backend engineering", "databases"],
-        mindset: "Keep learning, keep building.",
+        mindset: "I can learning i want.",
     };
 
     println!("Hi, I'm {}!", bagas.name);
@@ -53,9 +53,3 @@ fn main() {
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-
-<div align="center">
-
-✨ *Keep learning, keep building.*
-
-</div>
